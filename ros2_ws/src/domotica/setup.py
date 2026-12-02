@@ -29,6 +29,9 @@ setup(
         'console_scripts': [
             'agregador_nodo = domotica.agregador_nodo:main',
             'controlador_nodo = domotica.controlador_nodo:main',
+            'sensor_accesos_nodo = domotica.sensor_accesos_nodo:main',
+            'sensor_ambiente_nodo = domotica.sensor_ambiente_nodo:main',
+            'sensor_presencia_nodo = domotica.sensor_presencia_nodo:main',
         ],
     },
 )

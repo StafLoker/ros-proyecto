@@ -1,0 +1,88 @@
+rosbag2_bagfile_information:
+  version: 9
+  storage_identifier: mcap
+  duration:
+    nanoseconds: 16045398064
+  starting_time:
+    nanoseconds_since_epoch: 1796215741579997193
+  message_count: 51
+  topics_with_message_count:
+    - topic_metadata:
+        name: /accesos_topic
+        type: domotica_interfaces/msg/Accesos
+        serialization_format: cdr
+        offered_qos_profiles:
+          - history: unknown
+            depth: 0
+            reliability: reliable
+            durability: volatile
+            deadline:
+              sec: 9223372036
+              nsec: 854775807
+            lifespan:
+              sec: 9223372036
+              nsec: 854775807
+            liveliness: automatic
+            liveliness_lease_duration:
+              sec: 9223372036
+              nsec: 854775807
+            avoid_ros_namespace_conventions: false
+        type_description_hash: RIHS01_491b3b41420f463857d205aad8b0091a60f037e8158f45e229c69c42300c56e2
+      message_count: 17
+    - topic_metadata:
+        name: /ambiente_topic
+        type: domotica_interfaces/msg/Ambiente
+        serialization_format: cdr
+        offered_qos_profiles:
+          - history: unknown
+            depth: 0
+            reliability: reliable
+            durability: volatile
+            deadline:
+              sec: 9223372036
+              nsec: 854775807
+            lifespan:
+              sec: 9223372036
+              nsec: 854775807
+            liveliness: automatic
+            liveliness_lease_duration:
+              sec: 9223372036
+              nsec: 854775807
+            avoid_ros_namespace_conventions: false
+        type_description_hash: RIHS01_9b03b0023f1d0b1e6f28ae490b577e3c7bd54598b16630c6a5f1f4edea754a3a
+      message_count: 17
+    - topic_metadata:
+        name: /presencia_topic
+        type: std_msgs/msg/Bool
+        serialization_format: cdr
+        offered_qos_profiles:
+          - history: unknown
+            depth: 0
+            reliability: reliable
+            durability: volatile
+            deadline:
+              sec: 9223372036
+              nsec: 854775807
+            lifespan:
+              sec: 9223372036
+              nsec: 854775807
+            liveliness: automatic
+            liveliness_lease_duration:
+              sec: 9223372036
+              nsec: 854775807
+            avoid_ros_namespace_conventions: false
+        type_description_hash: RIHS01_feb91e995ff9ebd09c0cb3d2aed18b11077585839fb5db80193b62d74528f6c9
+      message_count: 17
+  compression_format: ""
+  compression_mode: ""
+  relative_file_paths:
+    - regreso_a_casa_0.mcap
+  files:
+    - path: regreso_a_casa_0.mcap
+      starting_time:
+        nanoseconds_since_epoch: 1796215741579997193
+      duration:
+        nanoseconds: 16045398064
+      message_count: 51
+  custom_data: ~
+  ros_distro: jazzy
